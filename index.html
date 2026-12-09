@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>יריד מיצוי זכויות פתח תקווה דצמבר 2026 – מפת התמצאות</title>
+<meta name="claude:search" content="Interactive mobile orientation map of a rights fair: visitors see rectangular service tables and a you-are-here registration point, plus facilities such as coffee, restrooms and exits, placed on a round hall floor plan, with a small icon per service and a choice of six languages. Staff unlock an edit screen with a code to add, drag, rotate, assign and remove tables, move the registration point, add or edit services, and save the layout, and can download a QR code and a printable scan sheet. Soft natural tones in a clean Apple-like style; also known as a venue map, booth map or floor plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, civic, welcoming — a printed fair floor plan you hold in your hand
+   IDEA the venue map handed out at the entrance, pins in soft natural colours
+   PICTURE the floor plan itself, full width, with service pins on it
+   COLOUR warm paper #f5f3ee, ink #1d1d1f, seven muted natural service hues
+   TYPE system SF / Heebo / Noto Sans Ethiopic; LAYOUT header, language pills, map, service list */
+:root{color-scheme:light dark;--bg:light-dark(#f5f3ee,#171614);--card:light-dark(#fff,#24221f);--ink:light-dark(#1d1d1f,#f2efe9);--mut:light-dark(#6e6a63,#a8a299);--line:light-dark(#e6e1d8,#37342f);--acc:light-dark(#4f6f5a,#9fc2a8);--sh:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(60,50,30,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Heebo","Noto Sans Ethiopic",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,14px)}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script type="application/json" id="st">{"tables": [{"id": "t01", "n": 1, "x": 69.57, "y": 23.98, "s": "", "r": 0}, {"id": "t02", "n": 2, "x": 77.66, "y": 31.55, "s": "", "r": 0}, {"id": "t03", "n": 3, "x": 82.97, "y": 41.26, "s": "", "r": 0}, {"id": "t04", "n": 4, "x": 84.99, "y": 52.14, "s": "", "r": 0}, {"id": "t05", "n": 5, "x": 83.51, "y": 63.12, "s": "", "r": 0}, {"id": "t06", "n": 6, "x": 78.67, "y": 73.08, "s": "", "r": 0}, {"id": "t07", "n": 7, "x": 70.97, "y": 81.03, "s": "", "r": 0}, {"id": "t08", "n": 8, "x": 68.84, "y": 39.81, "s": "", "r": 1}, {"id": "t09", "n": 9, "x": 73.0, "y": 53.0, "s": "", "r": 1}, {"id": "t10", "n": 10, "x": 68.84, "y": 66.19, "s": "", "r": 1}, {"id": "t11", "n": 11, "x": 31.16, "y": 39.81, "s": "", "r": 1}, {"id": "t12", "n": 12, "x": 27.0, "y": 53.0, "s": "", "r": 1}, {"id": "t13", "n": 13, "x": 31.16, "y": 66.19, "s": "", "r": 1}, {"id": "t14", "n": 14, "x": 30.43, "y": 23.98, "s": "", "r": 0}, {"id": "t15", "n": 15, "x": 22.34, "y": 31.55, "s": "", "r": 0}, {"id": "t16", "n": 16, "x": 17.03, "y": 41.26, "s": "", "r": 0}, {"id": "t17", "n": 17, "x": 15.01, "y": 52.14, "s": "", "r": 0}, {"id": "t18", "n": 18, "x": 16.49, "y": 63.12, "s": "", "r": 0}, {"id": "t19", "n": 19, "x": 21.33, "y": 73.08, "s": "", "r": 0}, {"id": "t20", "n": 20, "x": 29.03, "y": 81.03, "s": "", "r": 0}], "pois": [{"id": "pcafe", "k": "cafeg", "x": 67.3, "y": 15.8}, {"id": "plift", "k": "lift", "x": 24, "y": 17}, {"id": "pwc", "k": "wc", "x": 15, "y": 25}, {"id": "pinfo", "k": "info", "x": 37, "y": 87}], "reg": {"x": 50, "y": 80, "show": true}, "url": "https://klita-tlv.github.io/pt-fair-map/"}</script>
+<style>
+header{padding:22px 0 10px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand{flex-wrap:wrap}@media(max-width:600px){.brand{flex-direction:column;align-items:flex-start;gap:10px}}
+.brand{flex-direction:column;align-items:stretch}.logos{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:4px 0 10px;border-bottom:1px solid var(--line);margin-bottom:8px}.brand img{height:clamp(52px,9vw,86px);width:auto;object-fit:contain}#logo{max-width:62%}#logo2{max-width:36%}
+.brand .org{font-size:14px;color:var(--mut);margin:0}
+h1{font-size:clamp(24px,5.4vw,38px);line-height:1.08;margin:4px 0 0;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.langs{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.langs button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;height:40px;font-size:15px}
+.langs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<header class="wrap">
+  <div class="brand"><span class="logos"><img id="logo" alt="" class="hide"><img id="logo2" alt="" class="hide"></span><div><p class="org" id="tOrg"></p><h1 id="tTitle"></h1></div></div>
+  <nav class="langs" id="langs" aria-label="Language"></nav>
+</header>
+
+<style>
+.mapcard{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:10px;margin-top:8px}
+.mapbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 4px 8px}
+.mapbar h2{font-size:17px;margin:0;font-weight:600}
+.zoom{display:flex;gap:6px}
+.zoom button{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:22px;line-height:1}
+.mapwrap{overflow:auto;border-radius:16px;background:var(--bg);-webkit-overflow-scrolling:touch;max-height:82vh}
+.map{position:relative;width:100%;touch-action:pan-x pan-y;margin:0 auto}
+.map>img,.map>svg.ph{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.ph .hall{fill:light-dark(#ece6db,#2a2824);stroke:light-dark(#cfc6b7,#4a463f);stroke-width:6}
+.ph .sky{fill:light-dark(#f3efe8,#302d29);stroke:light-dark(#ddd5c8,#3a3732);stroke-width:2;stroke-dasharray:8 10}
+.ph .col{fill:light-dark(#fff,#3a3732);stroke:light-dark(#bdb3a3,#5a554d);stroke-width:3}
+.ph .aud{fill:light-dark(#d9cfc0,#3a3631)}.ph .door{fill:#8a5a3c}
+.ph .gap{fill:none;stroke:light-dark(#ece6db,#2a2824);stroke-width:12}.ph .arr{fill:none;stroke:var(--ink);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.ph .lbl{font:600 34px -apple-system,"Heebo","Noto Sans Ethiopic",sans-serif;fill:light-dark(#5b554c,#c9c2b6);text-anchor:middle}.ph .lbl.sm{font-size:30px}
+.tb{position:absolute;z-index:3;transform:translate(-50%,-50%);width:44px;height:25px;border-radius:7px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;gap:3px;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.22);padding:0 4px;font:700 12px/1 inherit;transition:transform .2s,opacity .2s}
+.tb.v{width:25px;height:44px;flex-direction:column;padding:4px 0}
+.tb svg{width:13px;height:13px;flex:none}
+.tb.dim{opacity:.22}.tb.on{transform:translate(-50%,-50%) scale(1.3);z-index:4}
+.tb.none{background:#9b958b!important;border-style:dashed}
+.edit .tb,.edit .reg{cursor:grab;touch-action:none}.edit .sel{outline:3px solid var(--ink);outline-offset:2px;z-index:4}
+.reg{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;border:3px solid var(--card);padding:0;z-index:2;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.reg svg{width:17px;height:17px}
+.reg::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:2px solid var(--ink);opacity:0;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.5);opacity:0}}
+.here{position:absolute;transform:translate(-50%,calc(-100% - 26px));background:var(--card);color:var(--ink);border-radius:14px;padding:7px 13px 8px;box-shadow:0 4px 16px rgba(0,0,0,.16);text-align:center;white-space:nowrap;pointer-events:none;z-index:2;line-height:1.2}
+.here b{display:block;font-size:15px}.here span{font-size:12px;color:var(--mut)}
+.here::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--card);transform:translateX(-50%) rotate(45deg)}
+.poi{position:absolute;z-index:3;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#7a746b;color:#fff;border:2px solid #fff;display:grid;place-items:center;padding:0;box-shadow:0 2px 6px rgba(0,0,0,.22);transition:transform .2s,opacity .2s}
+.poi svg{width:16px;height:16px}.poi.dim{opacity:.25}.poi.on{transform:translate(-50%,-50%) scale(1.3);z-index:4}
+.edit .poi{cursor:grab;touch-action:none}
+.tip{position:absolute;z-index:5;transform:translate(-50%,calc(-100% - 24px));background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;padding:7px 12px;border-radius:12px;white-space:nowrap;pointer-events:none;max-width:80vw;overflow:hidden;text-overflow:ellipsis}
+.loading .map{opacity:.55;transition:opacity .3s}
+.empty{padding:14px 6px 4px;color:var(--mut);font-size:15px;text-align:center}
+.info{display:flex;align-items:center;gap:12px;margin:0 2px 8px;padding:10px 12px;border-radius:14px;background:var(--bg);min-height:56px}
+.info .ic{width:36px;height:36px}.info b{display:block;line-height:1.25}.info span.t{font-size:14px;color:var(--mut)}
+.info .x{margin-inline-start:auto;width:40px;height:40px;border:0;background:none;font-size:22px;color:var(--mut);flex:none}
+.pinch{font-size:13px;color:var(--mut);text-align:center;margin:6px 0 2px}
+@media(max-width:600px){.wrap{padding:0 10px}.mapcard{padding:6px 6px 8px;border-radius:18px}.mapwrap{border-radius:14px;max-height:72vh}.mapbar{padding:2px 4px 6px}.tb{width:40px;height:23px;font-size:11px}.tb.v{width:23px;height:40px}.here{padding:6px 11px 7px}.here b{font-size:14px}}
+</style>
+<main class="wrap" id="app">
+  <section class="mapcard" id="mapcard">
+    <div class="mapbar"><h2 id="tMap"></h2><div class="zoom"><button id="zOut" aria-label="−">−</button><button id="zIn" aria-label="+">+</button></div></div>
+    <div class="info hide" id="info" aria-live="polite"></div>
+    <div class="mapwrap" id="mapwrap" dir="ltr"><div class="map" id="map" dir="ltr"></div></div>
+    <p class="pinch" id="tPinch"></p>
+    <p class="empty hide" id="tEmpty"></p>
+  </section>
+
+<style>
+.svc{margin:22px 0 30px}
+.svc h2{font-size:20px;margin:0 0 10px}
+.svc p.hint{color:var(--mut);margin:0 0 12px;font-size:15px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;list-style:none;padding:0;margin:0}
+.list button{width:100%;display:flex;align-items:center;gap:12px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:64px}
+.list button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.ic svg{width:21px;height:21px}
+.list .nm{font-weight:600;line-height:1.25}.list .tn{font-size:13px;color:var(--mut)}
+.list .off{opacity:.45}
+#flist .ic{background:#7a746b;border-radius:50%}
+.go{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}.go ul{margin:0 0 12px;padding-inline-start:20px;display:grid;gap:4px}.go .btn{display:inline-grid;place-items:center;text-decoration:none;color:var(--ink);height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-weight:500}
+</style>
+  <section class="svc" id="svcSec">
+    <h2 id="tSvc"></h2>
+    <p class="hint" id="tHint"></p>
+    <ul class="list" id="list"></ul>
+    <h2 id="tFac" style="margin-top:26px"></h2>
+    <ul class="list" id="flist"></ul>
+    <h2 id="tGo" style="margin-top:26px"></h2>
+    <div class="go"><ul id="goList"></ul><div class="row"><a class="btn" id="waze" href="https://waze.com/ul?ll=32.09472,34.88917&amp;navigate=yes"></a><a class="btn" id="gmaps" href="https://www.google.com/maps/search/?api=1&amp;query=32.09472,34.88917"></a></div></div>
+  </section>
+
+<style>
+.panel{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:18px;margin:16px 0}
+.panel h2{font-size:19px;margin:0 0 12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-weight:500}
+.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+:root[data-theme=dark] .btn.pri{color:#111}
+.btn.del{color:#b0493a}
+.btn:disabled{opacity:.45;cursor:default}
+.inp{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px;flex:1 1 200px}
+label.f{display:grid;gap:4px;font-size:14px;color:var(--mut);flex:1 1 200px}
+label.chk{display:flex;gap:8px;align-items:center;min-height:44px}
+label.chk input{width:22px;height:22px}
+.msg{font-size:14px;margin:10px 0 0;min-height:1.2em}
+.msg.err{color:#b0493a}.msg.ok{color:var(--acc)}
+.gate{max-width:420px;margin:40px auto}
+.qrbox{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.qrbox canvas{width:180px;height:180px;background:#fff;border-radius:12px;border:1px solid var(--line);image-rendering:pixelated}
+.sheet{width:min(100%,320px);height:auto!important;aspect-ratio:1240/1754;border:1px solid var(--line);border-radius:8px;background:#fff}
+.note{font-size:13px;color:var(--mut)}
+.ebar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;align-items:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);box-shadow:0 -4px 20px rgba(0,0,0,.12)}
+.ebar #estat{flex:1;text-align:center;font-size:13px;line-height:1.2}.ebar .btn{flex:none;padding:0 14px}
+.esheet{position:fixed;left:0;right:0;bottom:0;z-index:60;max-width:760px;margin:0 auto;background:var(--card);border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.22);max-height:60vh;overflow:auto;padding:0 14px calc(16px + env(safe-area-inset-bottom))}
+.eh{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--card);padding:14px 0 10px;z-index:1;font-size:17px}
+.eh .x{width:44px;height:44px;border:0;background:var(--bg);border-radius:50%;font-size:24px;line-height:1}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px;margin-bottom:12px}
+.sgrid button{display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);text-align:start;font-size:14px;line-height:1.2}
+.sgrid button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.sgrid .ic{width:32px;height:32px;border-radius:9px}.sgrid .ic svg{width:18px;height:18px}
+body.edit{padding-bottom:96px}.edit .tb::after,.edit .poi::after{content:"";position:absolute;inset:-9px}
+.srow{border:1px solid var(--line);border-radius:16px;padding:12px;margin:0 0 10px;display:grid;gap:10px}
+.srow .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.srow input[type=color]{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;padding:2px;background:var(--bg);flex:none}
+.srow select{flex:0 1 150px}
+.srow details summary{cursor:pointer;font-size:14px;color:var(--mut);min-height:32px;display:flex;align-items:center}
+.langgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;margin-top:6px}
+</style>
+  <section id="gate" class="panel gate hide">
+    <h2>כניסה לעריכת המפה</h2>
+    <form id="gateForm" class="row"><input id="code" class="inp" type="password" autocomplete="off" placeholder="קוד עריכה" aria-label="קוד עריכה"><button class="btn pri">כניסה</button></form>
+    <p class="msg err" id="gateMsg"></p>
+    <p class="note"><a href="#" id="toView">חזרה למפה למבקרים</a></p>
+  </section>
+
+  <div class="panel hide" id="tools">
+    <h2>עריכת המפה</h2>
+    <div class="row hide">
+      <button class="btn pri" id="add">+ הוסף שולחן</button>
+      <select id="selSvc" class="inp" aria-label="שירות לשולחן" disabled></select>
+      <button class="btn" id="rot" disabled>סיבוב שולחן</button>
+      <button class="btn del" id="rm" disabled>הסרה מהמפה</button>
+    </div>
+    <div class="row hide">
+      <select id="poiType" class="inp" aria-label="סוג נקודה"></select>
+      <button class="btn" id="addPoi">+ הוסף נקודה</button>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <label class="chk"><input type="checkbox" id="regShow"> הצגת נקודת הרישום ("אתם נמצאים כאן")</label>
+    </div>
+    <p class="note">נגיעה בשולחן פותחת חלונית לבחירת שירות, סיבוב והסרה. גוררים כדי להזיז. שולחן אפור עדיין לא שויך לשירות ולא מוצג למבקרים. הכפתורים בתחתית המסך מוסיפים שולחנות ונקודות ושומרים.</p>
+    <div class="row hide">
+      <button class="btn pri" id="save">שמירת השיבוץ</button>
+      <span class="note" id="dirty"></span>
+    </div>
+    <p class="msg" id="saveMsg"></p>
+  </div>
+
+  <section id="editor" class="hide">
+    <div class="panel">
+      <h2>שירותים</h2>
+      <p class="note">שם בעברית הוא חובה. תרגומים לשפות האחרות ממלאים תחת "שמות בשפות נוספות". שדה ריק יוצג בעברית.</p>
+      <div id="svcEd"></div>
+      <div class="row"><button class="btn" id="addSvc">+ הוסף שירות</button></div>
+      <p class="msg" id="svcMsg"></p>
+    </div>
+    <div class="panel hide">
+      <h2>מפה ולוגואים</h2>
+      <div class="row">
+        <label class="btn" style="display:inline-grid;place-items:center">העלאת תמונת מפה<input type="file" id="upMap" accept="image/*" class="hide"></label>
+        <button class="btn del" id="rmMap">הסרת תמונת המפה (חזרה לאולם עגול)</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <label class="btn" style="display:inline-grid;place-items:center">לוגו משרד העלייה והקליטה<input type="file" id="upLogo" accept="image/*" class="hide"></label>
+        <label class="btn" style="display:inline-grid;place-items:center">לוגו עיריית פתח תקווה<input type="file" id="upLogo2" accept="image/*" class="hide"></label>
+      </div>
+      <p class="note">התמונות נשמרות יחד עם השיבוץ בלחיצה על "שמירת השיבוץ".</p>
+    </div>
+    <div class="panel">
+      <h2>קוד QR ודף להדפסה</h2>
+      <label class="f">כתובת המפה למבקרים<input id="url" class="inp" dir="ltr"></label>
+      <div class="qrbox" style="margin-top:12px">
+        <canvas id="qr" width="600" height="600"></canvas>
+        <canvas id="sheet" class="sheet" width="1240" height="1754"></canvas>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button class="btn" id="dlQr">הורדת קוד QR</button>
+        <button class="btn" id="dlSheet">הורדת דף להדפסה</button>
+      </div>
+      <p class="msg" id="dlMsg"></p>
+    </div>
+    <div class="panel">
+      <h2>החלפת קוד עריכה</h2>
+      <div class="row"><input id="newCode" class="inp" type="text" autocomplete="off" placeholder="קוד חדש (4 תווים לפחות)"><button class="btn" id="setCode">עדכון</button></div>
+      <p class="note">הקוד החדש ייכנס לתוקף אחרי שמירה.</p>
+      <p class="note"><a href="#" id="toView2">צפייה במפה למבקרים</a></p>
+    </div>
+  </section>
+</main>
+<div class="ebar hide" id="ebar"><button class="btn" id="addT">+ שולחן</button><button class="btn" id="addP">+ נקודה</button><span class="note" id="estat"></span><button class="btn pri" id="save2">שמירה</button></div>
+<div class="esheet hide" id="esheet" role="dialog" aria-modal="false"><div class="eh"><b id="eTitle"></b><button class="x" id="eClose" aria-label="סגירה">×</button></div><div id="eBody"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LANGS=['he','en','ru','fr','es','am'];
+const ICONS={
+ advisors:['ייעוץ ואנשים','<path d="M8 12a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5m1-5.3c2.8-.4 5.6 1.3 6 5.3"/>'],
+ biz:['נורה / רעיון','<path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"/>'],
+ housing:['בית','<path d="M3 11 12 4l9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/>'],
+ jobs:['תיק עבודה','<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>'],
+ pop:['תעודה','<path d="M6 3h12v18H6zM12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-3 4h6"/>'],
+ tax:['קבלה / מסים','<path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 14l6-6m-5.5.5h.01m5 5h.01"/>'],
+ city:['בניין ציבורי','<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-5h6v5M9 11h.01M15 11h.01"/>'],
+ health:['בריאות','<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/>'],
+ edu:['השכלה','<path d="M3 8l9-4 9 4-9 4-9-4Zm4 2v5c3 2 7 2 10 0v-5"/>'],
+ family:['משפחה','<path d="M7 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm10 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm-5 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM3 20c0-4 2-7 4-7s3 1 3.5 2M21 20c0-4-2-7-4-7s-3 1-3.5 2M9 20c0-2.5 1.3-4 3-4s3 1.5 3 4"/>'],
+ money:['כסף והטבות','<circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v11"/>'],
+ legal:['משפטי','<path d="M12 4v16M7 20h10M5 8h14M5 8l-3 6a3 3 0 0 0 6 0L5 8Zm14 0-3 6a3 3 0 0 0 6 0l-3-6Z"/>'],
+ bus:['תחבורה','<path d="M6 4h12a2 2 0 0 1 2 2v10H4V6a2 2 0 0 1 2-2ZM4 11h16M7 19v-3m10 3v-3M8 14h.01M16 14h.01"/>'],
+ phone:['טלפון / קשר','<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/>'],
+ info:['מידע','<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>'],
+ tools:['כלי עבודה','<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5 2.5-2.5Z"/>'],
+ shield:['מגן','<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3Z"/>'],
+ flask:['מדע','<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7.5 15h9"/>'],
+ book:['ספר','<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15ZM5 19.5A1.5 1.5 0 0 0 6.5 21H19"/>'],
+ star:['כוכב','<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/>']};
+const POI={
+ coffee:['<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h2a2.5 2.5 0 0 1 0 5h-2M8 3v3m4-3v3"/>',{he:'עמדת קפה',en:'Coffee station',ru:'Кофе',fr:'Coin café',es:'Estación de café',am:'የቡና ቦታ'}],
+ cafeg:['<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h2a2.5 2.5 0 0 1 0 5h-2M8 3v3m4-3v3"/>',{he:'בית הקפה – קפה G',en:'Café G (lobby café)',ru:'Кафе G',fr:'Café G (café du hall)',es:'Café G (cafetería del vestíbulo)',am:'ካፌ ጂ'}],
+ wc:['<path d="M7 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM17 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM5 8h4v6H8v7H6v-7H5V8Zm10 0h4l2 7h-2.5v6h-3v-6H13l2-7ZM12 3v18"/>',{he:'שירותים',en:'Restrooms',ru:'Туалеты',fr:'Toilettes',es:'Baños',am:'መጸዳጃ ቤት'}],
+ water:['<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/>',{he:'עמדת מים',en:'Drinking water',ru:'Питьевая вода',fr:'Eau potable',es:'Agua potable',am:'የመጠጥ ውሃ'}],
+ aid:['<path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5V4Z"/>',{he:'עזרה ראשונה',en:'First aid',ru:'Первая помощь',fr:'Premiers secours',es:'Primeros auxilios',am:'የመጀመሪያ እርዳታ'}],
+ entry:['<path d="M14 4h5v16h-5M3 12h11m-4-4 4 4-4 4"/>',{he:'כניסה',en:'Entrance',ru:'Вход',fr:'Entrée',es:'Entrada',am:'መግቢያ'}],
+ exit:['<path d="M10 4H5v16h5M10 12h11m-4-4 4 4-4 4"/>',{he:'יציאה',en:'Exit',ru:'Выход',fr:'Sortie',es:'Salida',am:'መውጫ'}],
+ lift:['<path d="M5 3h14v18H5zM9 9l3-3 3 3M9 15l3 3 3-3"/>',{he:'מעלית',en:'Elevator',ru:'Лифт',fr:'Ascenseur',es:'Ascensor',am:'ሊፍት'}],
+ info:['<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>',{he:'מודיעין',en:'Information',ru:'Информация',fr:'Informations',es:'Información',am:'መረጃ'}],
+ seat:['<path d="M6 11V5h12v6M4 11h16v4H4zM6 15v5m12-5v5"/>',{he:'פינת ישיבה',en:'Seating area',ru:'Зона отдыха',fr:'Espace détente',es:'Zona de descanso',am:'የመቀመጫ ቦታ'}]};
+const REG_ICON='<path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M8 12h8M8 16h5"/>';
+const DEF_SV=[{"id": "btl", "c": "#3f6fa0", "i": "family", "n": {"he": "המוסד לביטוח לאומי", "en": "National Insurance (Bituach Leumi)", "ru": "Битуах Леуми (Национальное страхование)", "fr": "Bituah Leumi (Assurance nationale)", "es": "Bituaj Leumí (Seguro Nacional)", "am": "ብሔራዊ ኢንሹራንስ (ቢቱአህ ሌኡሚ)"}}, {"id": "pop", "c": "#7d6f9a", "i": "pop", "n": {"he": "רשות האוכלוסין וההגירה", "en": "Population and Immigration Authority", "ru": "Управление по делам населения и иммиграции", "fr": "Autorité de la population et de l'immigration", "es": "Autoridad de Población e Inmigración", "am": "የሕዝብና ኢሚግሬሽን ባለሥልጣን"}}, {"id": "tax", "c": "#857f4e", "i": "tax", "n": {"he": "רשות המיסים / מס הכנסה", "en": "Israel Tax Authority / Income Tax", "ru": "Налоговое управление / подоходный налог", "fr": "Autorité fiscale / impôt sur le revenu", "es": "Autoridad Tributaria / impuesto sobre la renta", "am": "የግብር ባለሥልጣን / የገቢ ግብር"}}, {"id": "customs", "c": "#9a6d55", "i": "money", "n": {"he": "מכס", "en": "Customs", "ru": "Таможня", "fr": "Douanes", "es": "Aduanas", "am": "ጉምሩክ"}}, {"id": "advisors", "c": "#2f5f8a", "i": "advisors", "n": {"he": "משרד העלייה והקליטה", "en": "Ministry of Aliyah and Integration", "ru": "Министерство алии и интеграции", "fr": "Ministère de l'Alya et de l'Intégration", "es": "Ministerio de Aliá e Integración", "am": "የአሊያና ውህደት ሚኒስቴር"}}, {"id": "klita", "c": "#a0687f", "i": "star", "n": {"he": "קליטה מיטיבה", "en": "Klita Meitiva", "ru": "Клита Меитива", "fr": "Klita Meitiva", "es": "Klita Meitiva", "am": "ክሊታ ሜይቲቫ"}}, {"id": "meitav", "c": "#6b7f4a", "i": "shield", "n": {"he": "מיטב (צה״ל)", "en": "Meitav – IDF Induction Center", "ru": "Мейтав – призывной пункт ЦАХАЛа", "fr": "Meitav – Centre de recrutement de Tsahal", "es": "Meitav – Centro de reclutamiento de las FDI", "am": "ሜይታቭ – የመከላከያ ሠራዊት ምልመላ ማዕከል"}}, {"id": "students", "c": "#8a5a9a", "i": "edu", "n": {"he": "מינהל הסטודנטים", "en": "Student Authority", "ru": "Управление по делам студентов", "fr": "Administration des étudiants", "es": "Administración de Estudiantes", "am": "የተማሪዎች አስተዳደር"}}, {"id": "jobs", "c": "#5f7d95", "i": "jobs", "n": {"he": "שירות התעסוקה", "en": "Israeli Employment Service", "ru": "Служба занятости", "fr": "Service de l'emploi", "es": "Servicio de Empleo", "am": "የሥራ ስምሪት አገልግሎት"}}, {"id": "doctors", "c": "#b0566a", "i": "health", "n": {"he": "מינהל רופאים", "en": "Physicians Administration", "ru": "Управление по делам врачей", "fr": "Administration des médecins", "es": "Administración de Médicos", "am": "የሐኪሞች አስተዳደር"}}, {"id": "licensing", "c": "#4f7a6a", "i": "legal", "n": {"he": "מקצועות רישוי", "en": "Professional Licensing", "ru": "Лицензирование профессий", "fr": "Licences professionnelles", "es": "Licencias profesionales", "am": "የሙያ ፈቃድ አሰጣጥ"}}, {"id": "eng", "c": "#6b6f78", "i": "tools", "n": {"he": "ארגון המהנדסים", "en": "Engineers Association", "ru": "Объединение инженеров", "fr": "Association des ingénieurs", "es": "Asociación de Ingenieros", "am": "የመሐንዲሶች ማኅበር"}}, {"id": "science", "c": "#2f7f8a", "i": "flask", "n": {"he": "קליטה במדע", "en": "Center for Absorption in Science", "ru": "Центр абсорбции в науке", "fr": "Centre d'intégration scientifique", "es": "Centro de Integración en la Ciencia", "am": "በሳይንስ የውህደት ማዕከል"}}, {"id": "maof", "c": "#a87a3a", "i": "money", "n": {"he": "מעו״ף (עסקים קטנים)", "en": "MAOF – Small Business Agency", "ru": "МААОФ – агентство малого бизнеса", "fr": "MAOF – Agence des petites entreprises", "es": "MAOF – Agencia de Pequeñas Empresas", "am": "ማኦፍ – የአነስተኛ ንግድ ኤጀንሲ"}}, {"id": "housing", "c": "#b06a52", "i": "housing", "n": {"he": "משרד הבינוי והשיכון", "en": "Ministry of Construction and Housing", "ru": "Министерство строительства и жилья", "fr": "Ministère de la Construction et du Logement", "es": "Ministerio de Construcción y Vivienda", "am": "የግንባታና መኖሪያ ቤት ሚኒስቴር"}}, {"id": "dior", "c": "#c0784a", "i": "housing", "n": {"he": "דיור", "en": "Housing", "ru": "Жильё", "fr": "Logement", "es": "Vivienda", "am": "መኖሪያ ቤት"}}, {"id": "arnona", "c": "#4f8a86", "i": "city", "n": {"he": "ארנונה (עיריית פ״ת)", "en": "Arnona (municipal tax) – Petah Tikva", "ru": "Арнона (муниципальный налог) – Петах-Тиква", "fr": "Arnona (taxe municipale) – Petah Tikva", "es": "Arnona (impuesto municipal) – Petaj Tikva", "am": "አርኖና (የማዘጋጃ ቤት ግብር) – ፔታህ ቲክቫ"}}, {"id": "cityabs", "c": "#3f8a6e", "i": "city", "n": {"he": "מחלקת קליטה (עיריית פ״ת)", "en": "Municipal Absorption Department", "ru": "Городской отдел абсорбции", "fr": "Service municipal d'intégration", "es": "Departamento Municipal de Integración", "am": "የከተማው የውህደት ክፍል"}}, {"id": "shil", "c": "#5b6f8f", "i": "info", "n": {"he": "שי״ל (שירות ייעוץ לאזרח)", "en": "SHIL – Citizen Advice Service", "ru": "ШИЛ – служба консультаций для граждан", "fr": "SHIL – Service de conseil aux citoyens", "es": "SHIL – Servicio de asesoría al ciudadano", "am": "ሺል – የዜጎች የምክር አገልግሎት"}}, {"id": "edu", "c": "#6a5f8a", "i": "book", "n": {"he": "מפקחת משרד החינוך", "en": "Ministry of Education Supervisor", "ru": "Инспектор Министерства образования", "fr": "Inspectrice du ministère de l'Éducation", "es": "Supervisora del Ministerio de Educación", "am": "የትምህርት ሚኒስቴር ተቆጣጣሪ"}}];
+const PALETTE=['#6f8f72','#c08544','#b06a52','#5f7d95','#7d6f9a','#857f4e','#4f8a86','#a0687f','#6b7f4a','#8a6d55','#3f6fa0','#b0566a'];
+const L={
+ he:{nm:'עברית',dir:'rtl',org:'משרד העלייה והקליטה · מרחב פתח תקווה',title:'יריד מיצוי זכויות פתח תקווה דצמבר 2026 – מפת התמצאות',map:'מפת היריד',svc:'השירותים ביריד',hint:'לחצו על שירות כדי לראות היכן הוא על המפה',table:'שולחן',tables:'שולחנות',empty:'מיקומי השולחנות יפורסמו בקרוב',soon:'מיקום יפורסם בקרוב',zin:'הגדלה',zout:'הקטנה',fac:'מתקנים במתחם',pinch:'אפשר להגדיל את המפה בצביטה או בכפתורי הזום',hallLbl:"אולם המופעים",entryLbl:"כניסה ראשית",go:"הגעה וחניה",addr:"היכל התרבות, רח׳ המכבים 5, פתח תקווה",park1:"חניון תת־קרקעי בהיכל (בתשלום)",park2:"חניון ציבורי ללא תשלום ברח׳ המכבים 21",acc:"המבנה נגיש לכיסאות גלגלים",waze:"ניווט ב־Waze",gmaps:"Google Maps",here:'אתם נמצאים כאן',reg:'עמדת רישום',scan:'סרקו את הקוד במצלמת הטלפון כדי לפתוח את מפת היריד'},
+ en:{nm:'English',dir:'ltr',org:'Ministry of Aliyah and Integration · Petah Tikva District',title:'Rights Fair Petah Tikva, December 2026 – Visitor Map',map:'Fair map',svc:'Services at the fair',hint:'Tap a service to see where it is on the map',table:'Table',tables:'Tables',empty:'Table locations will be published soon',soon:'Location coming soon',zin:'Zoom in',zout:'Zoom out',fac:'Facilities',pinch:'Pinch or use + and − to zoom the map',hallLbl:"Main auditorium",entryLbl:"Main entrance",go:"Getting here & parking",addr:"Heichal HaTarbut, 5 HaMaccabim St., Petah Tikva",park1:"Underground parking at the hall (paid)",park2:"Free public parking at 21 HaMaccabim St.",acc:"The building is wheelchair accessible",waze:"Navigate with Waze",gmaps:"Google Maps",here:'You are here',reg:'Registration desk',scan:'Scan the code with your phone camera to open the fair map'},
+ ru:{nm:'Русский',dir:'ltr',org:'Министерство алии и интеграции · Округ Петах-Тиква',title:'Ярмарка реализации прав, Петах-Тиква, декабрь 2026 – карта ярмарки',map:'Карта ярмарки',svc:'Услуги на ярмарке',hint:'Нажмите на услугу, чтобы увидеть её на карте',table:'Стол',tables:'Столы',empty:'Расположение столов скоро будет опубликовано',soon:'Место скоро будет указано',zin:'Увеличить',zout:'Уменьшить',fac:'Удобства',pinch:'Увеличивайте карту жестом или кнопками + и −',hallLbl:"Главный зал",entryLbl:"Главный вход",go:"Как добраться и парковка",addr:"Дворец культуры, ул. ха-Маккабим 5, Петах-Тиква",park1:"Подземная парковка у здания (платная)",park2:"Бесплатная парковка: ул. ха-Маккабим 21",acc:"Здание доступно для инвалидных колясок",waze:"Навигация в Waze",gmaps:"Google Maps",here:'Вы находитесь здесь',reg:'Стойка регистрации',scan:'Отсканируйте код камерой телефона, чтобы открыть карту ярмарки'},
+ fr:{nm:'Français',dir:'ltr',org:"Ministère de l'Alya et de l'Intégration · District de Petah Tikva",title:"Salon des droits, Petah Tikva, décembre 2026 – plan d'orientation",map:'Plan du salon',svc:'Services du salon',hint:'Touchez un service pour le voir sur le plan',table:'Table',tables:'Tables',empty:"L'emplacement des tables sera bientôt publié",soon:'Emplacement bientôt indiqué',zin:'Agrandir',zout:'Réduire',fac:'Commodités',pinch:'Pincez ou utilisez + et − pour zoomer',hallLbl:"Grande salle",entryLbl:"Entrée principale",go:"Accès et stationnement",addr:"Heichal HaTarbut, 5 rue HaMaccabim, Petah Tikva",park1:"Parking souterrain du centre (payant)",park2:"Parking public gratuit au 21 rue HaMaccabim",acc:"Le bâtiment est accessible en fauteuil roulant",waze:"Itinéraire Waze",gmaps:"Google Maps",here:'Vous êtes ici',reg:'Accueil et inscription',scan:"Scannez le code avec l'appareil photo de votre téléphone pour ouvrir le plan du salon"},
+ es:{nm:'Español',dir:'ltr',org:'Ministerio de Aliá e Integración · Distrito de Petaj Tikva',title:'Feria de Derechos Petaj Tikva, diciembre 2026 – mapa de orientación',map:'Mapa de la feria',svc:'Servicios en la feria',hint:'Toque un servicio para verlo en el mapa',table:'Mesa',tables:'Mesas',empty:'La ubicación de las mesas se publicará pronto',soon:'Ubicación próximamente',zin:'Acercar',zout:'Alejar',fac:'Instalaciones',pinch:'Pellizque o use + y − para ampliar el mapa',hallLbl:"Auditorio principal",entryLbl:"Entrada principal",go:"Cómo llegar y estacionamiento",addr:"Heijal HaTarbut, calle HaMacabim 5, Petaj Tikva",park1:"Estacionamiento subterráneo del centro (de pago)",park2:"Estacionamiento público gratuito en calle HaMacabim 21",acc:"El edificio es accesible para sillas de ruedas",waze:"Navegar con Waze",gmaps:"Google Maps",here:'Usted está aquí',reg:'Mesa de registro',scan:'Escanee el código con la cámara de su teléfono para abrir el mapa de la feria'},
+ am:{nm:'አማርኛ',dir:'ltr',org:'የአሊያና ውህደት ሚኒስቴር · የፔታህ ቲክቫ ክልል',title:'የመብቶች ትርኢት ፔታህ ቲክቫ፣ ዲሴምበር 2026 – የአቅጣጫ ካርታ',map:'የትርኢቱ ካርታ',svc:'በትርኢቱ ያሉ አገልግሎቶች',hint:'በካርታው ላይ ቦታውን ለማየት አገልግሎቱን ይንኩ',table:'ጠረጴዛ',tables:'ጠረጴዛዎች',empty:'የጠረጴዛዎቹ ቦታ በቅርቡ ይፋ ይሆናል',soon:'ቦታው በቅርቡ ይገለጻል',zin:'አጉላ',zout:'አሳንስ',fac:'መገልገያዎች',pinch:'ካርታውን ለማጉላት በሁለት ጣት ይጫኑ ወይም + እና − ይጠቀሙ',hallLbl:"ዋና አዳራሽ",entryLbl:"ዋና መግቢያ",go:"አድራሻና የመኪና ማቆሚያ",addr:"ሄይካል ሃታርቡት፣ ሃማካቢም ጎዳና 5፣ ፔታህ ቲክቫ",park1:"በሕንፃው ከመሬት በታች ማቆሚያ (በክፍያ)",park2:"ነፃ የሕዝብ ማቆሚያ፦ ሃማካቢም ጎዳና 21",acc:"ሕንፃው ለዊልቸር ተደራሽ ነው",waze:"በWaze ይጓዙ",gmaps:"Google Maps",here:'እዚህ ነዎት',reg:'የምዝገባ ጠረጴዛ',scan:'የትርኢቱን ካርታ ለመክፈት ኮዱን በስልክዎ ካሜራ ይቃኙ'}};
+
+let S={tables:[],hash:'',url:''};
+try{S=Object.assign(S,JSON.parse($('st').textContent))}catch(e){}
+if(!Array.isArray(S.services)||!S.services.length)S.services=JSON.parse(JSON.stringify(DEF_SV));
+if(!S.reg)S.reg={x:50,y:80,show:true};
+if(!Array.isArray(S.pois))S.pois=[{id: "pcafe", k: "cafeg", x: 67.3, y: 15.8}, {id: "plift", k: "lift", x: 24, y: 17}, {id: "pwc", k: "wc", x: 15, y: 25}, {id: "pinfo", k: "info", x: 37, y: 88}];
+let MAP='',LOGO='logo-moai.png',LOGO2='logo-pt.png';
+const svcById=id=>S.services.find(s=>s.id===id);
+const sname=(s,l)=>(s.n&&(s.n[l]||s.n.en||s.n.he))||'';
+const svg=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
+const icon=k=>svg((ICONS[k]||ICONS.star)[1]);
+const safeColor=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#9b958b';
+
+let lang='he';
+try{lang=localStorage.getItem('fairLang')||''}catch(e){}
+if(!L[lang]){const n=(navigator.language||'he').slice(0,2);lang=L[n]?n:'he'}
+let mode='view',zoom=1,focusSvc=null,sel=null,dirty=false,tipId=null;
+
+function sha256(str){
+ const K=[],H=[];let n=2,c=0;const f=x=>(x-(x|0))*4294967296|0;
+ while(c<64){let p=1;for(let d=2;d*d<=n;d++)if(n%d==0){p=0;break}if(p){if(c<8)H[c]=f(Math.pow(n,1/2));K[c++]=f(Math.pow(n,1/3))}n++}
+ const b=new TextEncoder().encode(str),l=b.length,w=new Uint32Array(((l+9+63)>>6)<<4);
+ for(let i=0;i<l;i++)w[i>>2]|=b[i]<<(24-(i%4)*8);w[l>>2]|=0x80<<(24-(l%4)*8);w[w.length-1]=l*8;
+ const r=(x,y)=>(x>>>y)|(x<<(32-y)),h=H.slice(),W=new Array(64);
+ for(let j=0;j<w.length;j+=16){let [a,bb,cc,d,e,ff,g,hh]=h;
+  for(let i=0;i<64;i++){if(i<16)W[i]=w[j+i]|0;else{const s0=r(W[i-15],7)^r(W[i-15],18)^(W[i-15]>>>3),s1=r(W[i-2],17)^r(W[i-2],19)^(W[i-2]>>>10);W[i]=(W[i-16]+s0+W[i-7]+s1)|0}
+   const t1=(hh+(r(e,6)^r(e,11)^r(e,25))+((e&ff)^(~e&g))+K[i]+W[i])|0,t2=((r(a,2)^r(a,13)^r(a,22))+((a&bb)^(a&cc)^(bb&cc)))|0;
+   hh=g;g=ff;ff=e;e=(d+t1)|0;d=cc;cc=bb;bb=a;a=(t1+t2)|0}
+  [a,bb,cc,d,e,ff,g,hh].forEach((v,i)=>h[i]=(h[i]+v)|0)}
+ return h.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('')}
+const hashCode=c=>sha256('pt-fair:'+c.trim());
+
+const ed=()=>mode==='edit';
+const UL=()=>ed()?'he':lang;
+function T(k){return L[UL()][k]}
+function setLang(l){lang=l;try{localStorage.setItem('fairLang',l)}catch(e){}
+ const html=document.documentElement;html.lang=UL();html.dir=L[UL()].dir;renderText();renderList();if(!MAP&&$('map').firstChild)renderMap();else renderPins()}
+function renderText(){
+ const t=L[UL()];
+ $('tOrg').textContent=t.org;$('tTitle').textContent=t.title.replace(' – ',' – ');document.title=L.he.title;$('tMap').textContent=t.map;$('tSvc').textContent=t.svc;$('tHint').textContent=t.hint;$('tEmpty').textContent=t.empty;$('tFac').textContent=t.fac;$('tGo').textContent=t.go;$('goList').innerHTML=[t.addr,t.park1,t.park2,t.acc].map(x=>`<li>${esc(x)}</li>`).join('');$('waze').textContent=t.waze;$('gmaps').textContent=t.gmaps;$('tPinch').textContent=t.pinch;
+ $('zIn').setAttribute('aria-label',t.zin);$('zOut').setAttribute('aria-label',t.zout);
+ $('langs').innerHTML=mode!=='view'?'':LANGS.map(k=>`<button lang="${k}" data-l="${k}" aria-pressed="${k===lang}">${L[k].nm}</button>`).join('');
+ for(const [id,src,alt] of [['logo',LOGO,'משרד העלייה והקליטה'],['logo2',LOGO2,'עיריית פתח תקווה']]){const lg=$(id);if(src){lg.src=src;lg.alt=alt;lg.classList.remove('hide')}else lg.classList.add('hide')}
+}
+function visible(){return S.tables.filter(t=>ed()||svcById(t.s))}
+const mapW=()=>`calc(${zoom} * min(100%, 76vh))`;
+function venueSvg(){const t=L[UL()],d=t.dir;
+ const cols=[];for(let k=0;k<16;k++){const a=Math.PI*2*k/16+Math.PI/16;const x=500+392*Math.sin(a),y=530-392*Math.cos(a);if(Math.abs(x-500)<120&&(y<300||y>800))continue;cols.push(`<circle class="col" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13"/>`)}
+ return `<svg class="ph" viewBox="0 0 1000 1000" aria-hidden="true">
+ <rect class="aud" x="250" y="14" width="500" height="92" rx="18"/><text class="lbl" x="500" y="72" direction="${d}">${esc(t.hallLbl)}</text>
+ <circle class="hall" cx="500" cy="530" r="430"/>
+ <circle class="sky" cx="500" cy="530" r="250"/>
+ ${cols.join('')}
+ <rect class="door" x="330" y="104" width="110" height="24" rx="5"/><rect class="door" x="560" y="104" width="110" height="24" rx="5"/>
+ <path class="gap" d="M420 958 A430 430 0 0 0 580 958"/>
+ <path class="arr" d="M500 995 L500 935 M478 957 L500 935 L522 957"/>
+ <text class="lbl sm" x="500" y="912" direction="${d}">${esc(t.entryLbl)}</text>
+ </svg>`}
+function renderMap(){
+ const m=$('map');m.style.width=mapW();
+ const base=MAP?`<img src="${esc(MAP)}" alt="">`:venueSvg();
+ m.innerHTML=base+'<div id="pins"></div>';renderPins()}
+function renderPins(){
+ const p=$('pins');if(!p)return;const tl=visible(),l=UL();
+ let h=tl.map(t=>{const s=svcById(t.s);const cls=['tb',t.r?'v':'',s?'':'none',focusSvc&&t.s!==focusSvc?'dim':'',(focusSvc&&t.s===focusSvc)||tipId===t.id?'on':'',sel===t.id?'sel':''].join(' ');
+  return `<button class="${cls}" data-id="${esc(t.id)}" style="left:${+t.x}%;top:${+t.y}%;${s?'background:'+safeColor(s.c):''}" aria-label="${esc((s?sname(s,l)+' · ':'')+T('table')+' '+t.n)}">${s?icon(s.i):''}<span>${+t.n}</span></button>`}).join('');
+ h+=S.pois.filter(o=>POI[o.k]).map(o=>`<button class="poi${focusSvc&&focusSvc!=='p:'+o.k?' dim':''}${focusSvc==='p:'+o.k||tipId===o.id?' on':''}${sel===o.id?' sel':''}" data-id="${esc(o.id)}" style="left:${+o.x}%;top:${+o.y}%" aria-label="${esc(POI[o.k][1][l])}">${svg(POI[o.k][0])}</button>`).join('');
+ if(S.reg.show||ed()){const r=S.reg;
+  h+=`<div class="here" dir="${L[l].dir}" style="left:${+r.x}%;top:${+r.y}%;${S.reg.show?'':'opacity:.4'}"><b>${esc(T('here'))}</b><span>${esc(T('reg'))}</span></div><button class="reg${sel==='reg'?' sel':''}" data-id="reg" style="left:${+r.x}%;top:${+r.y}%;${S.reg.show?'':'opacity:.4'}" aria-label="${esc(T('here')+' · '+T('reg'))}">${svg(REG_ICON)}</button>`}
+ p.innerHTML=h;renderInfo();
+ $('tEmpty').classList.toggle('hide',!(mode==='view'&&!tl.length));
+ $('dirty').textContent=dirty?'יש שינויים שלא נשמרו':'';if(dirty&&ed()){$('estat').textContent='יש שינויים שלא נשמרו';$('estat').style.color=''}}
+function renderInfo(){const box=$('info');const o=tipId&&S.pois.find(x=>x.id===tipId),t=tipId&&S.tables.find(x=>x.id===tipId);
+ let ic='',nm='',sub='';
+ if(o&&POI[o.k]){ic=`<span class="ic" style="background:#7a746b;border-radius:50%">${svg(POI[o.k][0])}</span>`;nm=POI[o.k][1][lang]}
+ else if(t&&svcById(t.s)){const sv=svcById(t.s);ic=`<span class="ic" style="background:${safeColor(sv.c)}">${icon(sv.i)}</span>`;nm=sname(sv,lang);sub=T('table')+' '+t.n}
+ if(mode!=='view'||!nm){box.classList.add('hide');box.innerHTML='';return}
+ box.setAttribute('dir',L[lang].dir);box.classList.remove('hide');
+ box.innerHTML=`${ic}<span><b>${esc(nm)}</b>${sub?`<span class="t">${esc(sub)}</span>`:''}</span><button class="x" aria-label="×">×</button>`}
+$('info').addEventListener('click',e=>{if(e.target.closest('.x')){tipId=null;focusSvc=null;renderPins();renderList()}});
+function tipHtml(){const o=S.pois.find(x=>x.id===tipId);if(o&&POI[o.k])return `<div class="tip" dir="${L[lang].dir}" style="left:${+o.x}%;top:${+o.y}%">${esc(POI[o.k][1][lang])}</div>`;const t=S.tables.find(x=>x.id===tipId);if(!t)return'';const s=svcById(t.s);if(!s)return'';
+ return `<div class="tip" dir="${L[lang].dir}" style="left:${+t.x}%;top:${+t.y}%">${esc(sname(s,lang))} · ${esc(T('table'))} ${+t.n}</div>`}
+function renderList(){
+ const l=UL();
+ const ks=[...new Set(S.pois.map(o=>o.k))].filter(k=>POI[k]);$('tFac').classList.toggle('hide',!ks.length);
+ $('flist').innerHTML=ks.map(k=>`<li><button data-s="p:${k}" aria-pressed="${focusSvc==='p:'+k}"><span class="ic">${svg(POI[k][0])}</span><span class="nm">${esc(POI[k][1][l])}</span></button></li>`).join('');
+ $('list').innerHTML=S.services.map(s=>{const ns=S.tables.filter(t=>t.s===s.id).map(t=>+t.n).sort((a,b)=>a-b);
+  const tb=ns.length?`${L[l][ns.length>1?'tables':'table']} ${ns.join(', ')}`:L[l].soon;
+  return `<li><button data-s="${esc(s.id)}" aria-pressed="${focusSvc===s.id}" ${ns.length?'':'class="off"'}><span class="ic" style="background:${safeColor(s.c)}">${icon(s.i)}</span><span><span class="nm">${esc(sname(s,l))}</span><br><span class="tn">${esc(tb)}</span></span></button></li>`}).join('')}
+
+$('langs').addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(b)setLang(b.dataset.l)});
+const onLegend=e=>{const b=e.target.closest('button[data-s]');if(!b)return;const id=b.dataset.s;focusSvc=focusSvc===id?null:id;tipId=null;
+ if(focusSvc){const t=id.startsWith('p:')?S.pois.find(x=>'p:'+x.k===id):S.tables.find(x=>x.s===id);if(t){tipId=t.id;$('mapcard').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>centerOn(t),350)}}renderList();renderPins()};
+$('list').addEventListener('click',onLegend);$('flist').addEventListener('click',onLegend);
+function zoomTo(z,fx,fy){const w=$('mapwrap'),r=w.getBoundingClientRect();z=Math.max(1,Math.min(5,z));if(fx==null){fx=r.left+r.width/2;fy=r.top+r.height/2}
+ const ox=fx-r.left,oy=fy-r.top,k=z/zoom,sl=w.scrollLeft,stp=w.scrollTop;zoom=z;$('map').style.width=mapW();
+ w.scrollLeft=(sl+ox)*k-ox;w.scrollTop=(stp+oy)*k-oy}
+$('zIn').onclick=()=>zoomTo(zoom*1.5);$('zOut').onclick=()=>zoomTo(zoom/1.5);
+function centerOn(it){const w=$('mapwrap'),m=$('map');if(!it||zoom<=1)return;w.scrollTo({left:m.clientWidth*it.x/100-w.clientWidth/2,top:m.clientHeight*it.y/100-w.clientHeight/2,behavior:'smooth'})}
+let pinch=null;
+const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+$('mapwrap').addEventListener('touchstart',e=>{if(e.touches.length===2&&!drag){pinch={d:dist(e.touches),z:zoom}}},{passive:true});
+$('mapwrap').addEventListener('touchmove',e=>{if(pinch&&e.touches.length===2){e.preventDefault();const t=e.touches;zoomTo(pinch.z*dist(t)/pinch.d,(t[0].clientX+t[1].clientX)/2,(t[0].clientY+t[1].clientY)/2)}},{passive:false});
+$('mapwrap').addEventListener('touchend',e=>{if(e.touches.length<2)pinch=null});
+$('mapwrap').addEventListener('wheel',e=>{if(e.ctrlKey){e.preventDefault();zoomTo(zoom*(e.deltaY<0?1.1:0.9),e.clientX,e.clientY)}},{passive:false});
+
+// tap in view; select + drag in edit
+let drag=null;
+$('map').addEventListener('pointerdown',e=>{const b=e.target.closest('.tb,.reg,.poi');
+ if(!ed())return;
+ if(!b){if(sel){sel=null;closeSheet();renderPins()}return}
+ e.preventDefault();const id=b.dataset.id,o=itemById(id);if(!o)return;const r=$('map').getBoundingClientRect();
+ drag={id,moved:false,sx:e.clientX,sy:e.clientY,dx:e.clientX-(r.left+r.width*o.x/100),dy:e.clientY-(r.top+r.height*o.y/100)};
+ try{$('map').setPointerCapture(e.pointerId)}catch(x){}});
+$('map').addEventListener('pointermove',e=>{if(!drag)return;
+ if(!drag.moved&&Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)<7)return;
+ if(!drag.moved){drag.moved=true;sel=drag.id;closeSheet();renderPins()}
+ const r=$('map').getBoundingClientRect();
+ const x=+Math.max(0,Math.min(100,(e.clientX-drag.dx-r.left)/r.width*100)).toFixed(2),y=+Math.max(0,Math.min(100,(e.clientY-drag.dy-r.top)/r.height*100)).toFixed(2);
+ const o=itemById(drag.id);if(!o)return;o.x=x;o.y=y;
+ const sel2=drag.id==='reg'?'.reg,.here':`[data-id="${CSS.escape(drag.id)}"]`;
+ $('pins').querySelectorAll(sel2).forEach(el=>{el.style.left=x+'%';el.style.top=y+'%'})});
+$('map').addEventListener('click',e=>{if(mode!=='view')return;const b=e.target.closest('.tb,.poi');const id=b?b.dataset.id:null;tipId=id&&tipId!==id?id:null;if(!id)focusSvc=null;renderPins();renderList()});
+const endDrag=()=>{if(!drag)return;const d=drag;drag=null;if(d.moved){dirty=true;renderPins()}else openSheet(d.id)};
+$('map').addEventListener('pointerup',endDrag);$('map').addEventListener('pointercancel',endDrag);
+
+// table tools
+function fillSvcSelect(){$('selSvc').innerHTML='<option value="">— בחר שירות —</option>'+S.services.map(s=>`<option value="${esc(s.id)}">${esc(s.n.he||sname(s,'he'))}</option>`).join('')}
+function syncSel(){const t=S.tables.find(v=>v.id===sel),o=S.pois.find(v=>v.id===sel);$('selSvc').disabled=!t;$('rm').disabled=!(t||o);$('rot').disabled=!t;$('selSvc').value=t?(t.s||''):''}
+$('add').onclick=()=>{const n=S.tables.reduce((m,t)=>Math.max(m,+t.n||0),0)+1;const t={id:'t'+Date.now().toString(36),n,x:50,y:50,s:'',r:0};
+ S.tables.push(t);sel=t.id;dirty=true;syncSel();renderPins();renderList()};
+$('selSvc').onchange=e=>{const t=S.tables.find(v=>v.id===sel);if(t){t.s=e.target.value;dirty=true;renderPins();renderList()}};
+$('rot').onclick=()=>{const t=S.tables.find(v=>v.id===sel);if(t){t.r=t.r?0:1;dirty=true;renderPins()}};
+$('rm').onclick=()=>{S.tables=S.tables.filter(v=>v.id!==sel);S.pois=S.pois.filter(v=>v.id!==sel);sel=null;dirty=true;syncSel();renderPins();renderList()};
+$('poiType').innerHTML=Object.keys(POI).map(k=>`<option value="${k}">${POI[k][1].he}</option>`).join('');
+$('addPoi').onclick=()=>{const o={id:'p'+Date.now().toString(36),k:$('poiType').value,x:50,y:50};S.pois.push(o);sel=o.id;dirty=true;syncSel();renderPins();renderList()};
+$('regShow').onchange=e=>{S.reg.show=e.target.checked;dirty=true;renderPins()};
+
+// services editor
+const LN={he:'עברית',en:'English',ru:'Русский',fr:'Français',es:'Español',am:'አማርኛ'};
+let delArm=null;
+function renderSvcEd(){
+ $('svcEd').innerHTML=S.services.map(s=>`<div class="srow" data-sid="${esc(s.id)}">
+  <div class="top"><span class="ic" style="background:${safeColor(s.c)}">${icon(s.i)}</span>
+   <input class="inp" data-k="he" value="${esc(s.n.he||'')}" placeholder="שם השירות בעברית" aria-label="שם בעברית">
+   <input type="color" data-k="c" value="${safeColor(s.c)}" aria-label="צבע">
+   <select class="inp" data-k="i" aria-label="סמל">${Object.keys(ICONS).map(k=>`<option value="${k}"${k===s.i?' selected':''}>${ICONS[k][0]}</option>`).join('')}</select></div>
+  <details><summary>שמות בשפות נוספות</summary><div class="langgrid">${LANGS.slice(1).map(k=>`<label class="f">${LN[k]}<input class="inp" data-k="${k}" lang="${k}" dir="ltr" value="${esc(s.n[k]||'')}"></label>`).join('')}</div></details>
+  <div class="row"><button class="btn del" data-act="del">${delArm===s.id?'לחצו שוב למחיקה':'מחיקת שירות'}</button></div></div>`).join('')}
+$('svcEd').addEventListener('input',e=>{const el=e.target,row=el.closest('.srow');if(!row||!el.dataset.k)return;const s=svcById(row.dataset.sid);if(!s)return;const k=el.dataset.k;
+ if(k==='c'){s.c=el.value;row.querySelector('.ic').style.background=el.value}
+ else if(k==='i'){s.i=el.value;row.querySelector('.ic').innerHTML=icon(el.value)}
+ else s.n[k]=el.value;
+ dirty=true;renderList();renderPins();fillSvcSelect();syncSel()});
+$('svcEd').addEventListener('click',async e=>{const b=e.target.closest('button[data-act]');if(!b)return;const row=b.closest('.srow'),s=svcById(row.dataset.sid);if(!s)return;
+ if(b.dataset.act==='del'){if(delArm!==s.id){delArm=s.id;renderSvcEd();return}
+  S.services=S.services.filter(x=>x!==s);S.tables.forEach(t=>{if(t.s===s.id)t.s=''});delArm=null;dirty=true;renderSvcEd();fillSvcSelect();syncSel();renderList();renderPins();return}
+});
+$('addSvc').onclick=()=>{const s={id:'s'+Date.now().toString(36),c:PALETTE[S.services.length%PALETTE.length],i:'star',n:{he:''}};S.services.push(s);dirty=true;renderSvcEd();fillSvcSelect();renderList();
+ const inp=$('svcEd').querySelector(`[data-sid="${s.id}"] input[data-k="he"]`);if(inp)inp.focus()};
+
+function readImg(file,max,type){return new Promise((ok,no)=>{const fr=new FileReader();fr.onerror=no;fr.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{
+ const k=Math.min(1,max/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);
+ const cx=cv.getContext('2d');if(type==='image/jpeg'){cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height)}cx.drawImage(im,0,0,cv.width,cv.height);ok(cv.toDataURL(type,.86))};im.src=fr.result};fr.readAsDataURL(file)})}
+$('upMap').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{MAP=await readImg(f,2400,'image/jpeg');dirty=true;renderMap()}catch(x){msg('saveMsg','לא הצלחתי לקרוא את התמונה','err')}};
+$('rmMap').onclick=()=>{MAP='';dirty=true;renderMap()};
+$('upLogo').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{LOGO=await readImg(f,600,'image/png');dirty=true;renderText();drawQR()}catch(x){msg('saveMsg','לא הצלחתי לקרוא את הלוגו','err')}};
+$('upLogo2').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{LOGO2=await readImg(f,600,'image/png');dirty=true;renderText();drawQR()}catch(x){msg('saveMsg','לא הצלחתי לקרוא את הלוגו','err')}};
+$('setCode').onclick=()=>{const v=$('newCode').value.trim();if(v.length<4){msg('saveMsg','הקוד חייב להכיל 4 תווים לפחות','err');return}pendingHash=hashCode(v);pendingCode=v;dirty=true;$('newCode').value='';msg('saveMsg','הקוד יעודכן בשמירה הבאה','ok');renderPins()};
+$('url').oninput=e=>{S.url=e.target.value.trim();dirty=true;drawQR();renderPins()};
+function msg(id,t,k){const m=$(id);m.textContent=t;m.className='msg '+(k||'');if(id==='saveMsg'){$('estat').textContent=t;$('estat').style.color=k==='err'?'#b0493a':k==='ok'?'var(--acc)':''}}
+function itemById(id){return id==='reg'?S.reg:(S.tables.find(v=>v.id===id)||S.pois.find(v=>v.id===id))}
+let rmArm=false;
+function closeSheet(){$('esheet').classList.add('hide');rmArm=false}
+function openSheet(id){sel=id;rmArm=false;renderPins();syncSel();drawSheet2();$('esheet').classList.remove('hide');
+ const el=$('pins').querySelector(`[data-id="${CSS.escape(id)}"]`);if(el){const r=el.getBoundingClientRect(),lim=innerHeight*0.36;if(r.top>lim||r.top<60)window.scrollBy({top:r.top-innerHeight*0.2,behavior:'smooth'})}}
+function drawSheet2(){const id=sel,t=S.tables.find(v=>v.id===id),o=S.pois.find(v=>v.id===id);let h='';
+ if(id==='__addp'){$('eTitle').textContent='הוספת נקודה';h=`<div class="sgrid">${Object.keys(POI).map(k=>`<button data-a="addp" data-v="${k}"><span class="ic" style="background:#7a746b;border-radius:50%">${svg(POI[k][0])}</span>${esc(POI[k][1].he)}</button>`).join('')}</div>`}
+ else if(t){$('eTitle').textContent='שולחן '+t.n+(svcById(t.s)?' · '+(svcById(t.s).n.he||''):'');
+  h=`<div class="sgrid"><button data-a="svc" data-v="" aria-pressed="${!t.s}"><span class="ic" style="background:#9b958b"></span>ללא שירות</button>${S.services.map(sv=>`<button data-a="svc" data-v="${esc(sv.id)}" aria-pressed="${t.s===sv.id}"><span class="ic" style="background:${safeColor(sv.c)}">${icon(sv.i)}</span>${esc(sv.n.he||'')}</button>`).join('')}</div>
+  <div class="row"><button class="btn" data-a="rot">${t.r?'סיבוב לשולחן שוכב':'סיבוב לשולחן עומד'}</button><button class="btn del" data-a="rm">${rmArm?'לחצו שוב להסרה':'הסרת השולחן'}</button></div>`}
+ else if(o&&POI[o.k]){$('eTitle').textContent=POI[o.k][1].he;
+  h=`<div class="sgrid">${Object.keys(POI).map(k=>`<button data-a="ptype" data-v="${k}" aria-pressed="${o.k===k}"><span class="ic" style="background:#7a746b;border-radius:50%">${svg(POI[k][0])}</span>${esc(POI[k][1].he)}</button>`).join('')}</div><div class="row"><button class="btn del" data-a="rm">${rmArm?'לחצו שוב להסרה':'הסרת הנקודה'}</button></div>`}
+ else if(id==='reg'){$('eTitle').textContent='נקודת הרישום';h=`<label class="chk"><input type="checkbox" data-a="regshow" ${S.reg.show?'checked':''}> מוצגת למבקרים ("אתם נמצאים כאן")</label><p class="note">גוררים את הנקודה כדי להזיז אותה.</p>`}
+ else{closeSheet();return}
+ $('eBody').innerHTML=h}
+$('eBody').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v,t=S.tables.find(x=>x.id===sel),o=S.pois.find(x=>x.id===sel);
+ if(a==='svc'&&t){t.s=v;dirty=true;renderPins();renderList();closeSheet();return}
+ if(a==='rot'&&t){t.r=t.r?0:1;dirty=true;renderPins();drawSheet2();return}
+ if(a==='ptype'&&o){o.k=v;dirty=true;renderPins();renderList();closeSheet();return}
+ if(a==='addp'){const p=freeSpot();const n={id:'p'+Date.now().toString(36),k:v,x:p[0],y:p[1]};S.pois.push(n);dirty=true;renderPins();renderList();closeSheet();sel=n.id;renderPins();return}
+ if(a==='rm'){if(!rmArm){rmArm=true;drawSheet2();return}S.tables=S.tables.filter(x=>x.id!==sel);S.pois=S.pois.filter(x=>x.id!==sel);sel=null;dirty=true;closeSheet();renderPins();renderList();return}});
+$('eBody').addEventListener('change',e=>{if(e.target.dataset.a==='regshow'){S.reg.show=e.target.checked;$('regShow').checked=S.reg.show;dirty=true;renderPins()}});
+$('eClose').onclick=()=>{closeSheet();sel=null;renderPins()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('esheet').classList.contains('hide')){closeSheet();sel=null;renderPins()}});
+function freeSpot(){const all=[...S.tables,...S.pois,S.reg];for(const [x,y] of [[50,32],[42,32],[58,32],[50,24],[50,66],[40,66],[60,66],[30,50],[70,50]]){if(all.every(o=>Math.hypot(o.x-x,o.y-y)>6))return [x,y]}return [50,32]}
+$('addT').onclick=()=>{const n=S.tables.reduce((m,t)=>Math.max(m,+t.n||0),0)+1;const p=freeSpot();const t={id:'t'+Date.now().toString(36),n,x:p[0],y:p[1],s:'',r:0};S.tables.push(t);dirty=true;renderList();openSheet(t.id)};
+$('addP').onclick=()=>{sel='__addp';drawSheet2();$('esheet').classList.remove('hide')};
+$('save2').onclick=()=>$('save').click();
+
+const API='https://script.google.com/macros/s/AKfycbzCxArGdMiXDoSIyB9W5QnsdiIlFWKpSgrVx1U6pA0RE0Jj11hnzeDrE3kb4QAZyw-v/exec';
+let editCode='',pendingHash=null,pendingCode='';try{editCode=sessionStorage.getItem('fairCode')||''}catch(e){}
+async function api(body){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)});return r.json()}
+$('save').onclick=async()=>{
+ if(S.services.some(s=>!(s.n.he||'').trim())){msg('saveMsg','לכל שירות צריך שם בעברית','err');return}
+ $('save').disabled=true;$('save2').disabled=true;msg('saveMsg','שומר…');
+ try{const res=await api({code:editCode,newHash:pendingHash,state:{tables:S.tables,services:S.services,pois:S.pois,reg:S.reg,url:S.url}});
+  if(res.ok){dirty=false;if(pendingHash){editCode=pendingCode;try{sessionStorage.setItem('fairCode',editCode)}catch(e){}pendingHash=null}msg('saveMsg','נשמר. המפה מתעדכנת אצל כל המבקרים.','ok');renderPins()}
+  else msg('saveMsg',res.error==='code'?'קוד העריכה כבר לא תקף. צאו והיכנסו מחדש עם הקוד העדכני.':res.error==='size'?'יותר מדי נתונים לשמירה.':'השמירה נכשלה. נסו שוב.','err')}
+ catch(e){msg('saveMsg','אין חיבור לשרת השמירה. בדקו את האינטרנט ונסו שוב.','err')}
+ $('save').disabled=false;$('save2').disabled=false};
+async function loadRemote(){$('mapcard').classList.add('loading');
+ try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),9000);const r=await fetch(API,{signal:ctl.signal,cache:'no-store'});clearTimeout(tm);const d=await r.json();
+  if(d&&Array.isArray(d.tables)&&!dirty){for(const k of ['tables','services','pois','reg','url'])if(d[k]!=null)S[k]=d[k];
+   if(!Array.isArray(S.services)||!S.services.length)S.services=JSON.parse(JSON.stringify(DEF_SV));
+   setLang(lang);renderMap();if(ed()){$('url').value=S.url||'';$('regShow').checked=!!S.reg.show;fillSvcSelect();syncSel();renderSvcEd();drawQR()}}}
+ catch(e){}
+ $('mapcard').classList.remove('loading')}
+
+// QR + print sheet
+function drawQR(){const cv=$('qr'),cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,600,600);
+ if(!window.qrcode||!S.url){drawSheet(null);return}
+ const q=qrcode(0,'M');q.addData(S.url);q.make();const n=q.getModuleCount(),m=4,s=Math.floor(600/(n+m*2)),o=Math.floor((600-s*n)/2);
+ cx.fillStyle='#1d1d1f';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))cx.fillRect(o+c*s,o+r*s,s,s);drawSheet(cv)}
+async function drawSheet(qr){const cv=$('sheet'),cx=cv.getContext('2d'),W=1240;cx.fillStyle='#fff';cx.fillRect(0,0,W,1754);
+ const F='-apple-system,"Heebo","Noto Sans Ethiopic",sans-serif';let y=110;
+ const ims=[];for(const src of [LOGO,LOGO2])if(src){const im=new Image();im.src=src;try{await im.decode();ims.push(im)}catch(e){}}
+ if(ims.length){const hh=150,ws=ims.map(im=>im.width*hh/im.height),gap=60,tot=ws.reduce((a,b)=>a+b,0)+gap*(ims.length-1);let x=(W-tot)/2;ims.forEach((im,i)=>{cx.drawImage(im,x,y,ws[i],hh);x+=ws[i]+gap});y+=hh+60}
+ cx.textAlign='center';cx.fillStyle='#6e6a63';cx.direction='rtl';cx.font=`500 34px ${F}`;cx.fillText(L.he.org,W/2,y);y+=78;
+ cx.fillStyle='#1d1d1f';cx.font=`700 56px ${F}`;y=wrapText(cx,L.he.title,W/2,y,1000,66)+50;
+ if(qr){cx.drawImage(qr,(W-560)/2,y,560,560)}else{cx.strokeStyle='#ccc';cx.strokeRect((W-560)/2,y,560,560)}y+=630;
+ cx.strokeStyle='#e6e1d8';cx.lineWidth=2;cx.beginPath();cx.moveTo(160,y-30);cx.lineTo(W-160,y-30);cx.stroke();
+ for(const k of LANGS){cx.direction=L[k].dir;cx.fillStyle='#1d1d1f';cx.font=`500 29px ${F}`;y=wrapText(cx,L[k].scan,W/2,y,980,38)+66}}
+function wrapText(cx,t,x,y,max,lh){const ws=t.split(' ');let line='';for(const w of ws){const tst=line?line+' '+w:w;if(cx.measureText(tst).width>max&&line){cx.fillText(line,x,y);line=w;y+=lh}else line=tst}cx.fillText(line,x,y);return y}
+function save(name,cv){try{const a=document.createElement('a');a.href=cv.toDataURL('image/png');a.download=name;document.body.appendChild(a);a.click();a.remove();msg('dlMsg','הקובץ ירד','ok')}catch(e){msg('dlMsg','ההורדה לא הושלמה. אפשר ללחוץ לחיצה ארוכה על התמונה ולשמור אותה.','err')}}
+$('dlQr').onclick=()=>save('fair-map-qr.png',$('qr'));$('dlSheet').onclick=()=>save('fair-map-print-sheet.png',$('sheet'));
+
+// routing
+function unlocked(){return !!editCode}
+let memUnlock=false;
+function route(){const want=location.hash==='#edit';
+ mode=want?((unlocked()||memUnlock)?'edit':'gate'):'view';
+ document.body.classList.toggle('edit',ed());
+ $('gate').classList.toggle('hide',mode!=='gate');$('editor').classList.toggle('hide',!ed());$('tools').classList.toggle('hide',!ed());$('ebar').classList.toggle('hide',!ed());closeSheet();
+ $('mapcard').classList.toggle('hide',mode==='gate');$('svcSec').classList.toggle('hide',mode==='gate');
+ $('langs').classList.toggle('hide',mode!=='view');
+ sel=null;tipId=null;focusSvc=null;setLang(lang);renderMap();
+ if(ed()){$('url').value=S.url||'';$('regShow').checked=!!S.reg.show;fillSvcSelect();syncSel();renderSvcEd();(document.fonts?document.fonts.ready:Promise.resolve()).then(drawQR)}
+ if(mode==='gate')$('code').focus()}
+$('gateForm').onsubmit=async e=>{e.preventDefault();const v=$('code').value.trim();if(!v)return;msg('gateMsg','בודק…');
+ try{const res=await api({code:v,check:true});if(res.ok){editCode=v;try{sessionStorage.setItem('fairCode',v)}catch(x){}memUnlock=true;$('code').value='';msg('gateMsg','');route()}else msg('gateMsg','קוד שגוי. נסו שוב.','err')}
+ catch(x){msg('gateMsg','אין חיבור לשרת. בדקו את האינטרנט ונסו שוב.','err')}};
+let leaveArm=false;
+$('toView').onclick=$('toView2').onclick=e=>{e.preventDefault();if(dirty&&ed()&&!leaveArm){msg('saveMsg','יש שינויים שלא נשמרו. לחצו שוב כדי לצאת בלי לשמור.','err');leaveArm=true;return}location.hash='';route()};
+window.addEventListener('hashchange',route);
+$('app').insertBefore($('tools'),$('mapcard'));
+route();loadRemote();
+}
+</script>
+</body>
+</html>
