@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>יריד מיצוי זכויות פתח תקווה דצמבר 2026 – מפת התמצאות</title>
-<meta name="claude:search" content="Interactive mobile orientation map of a rights fair: visitors see rectangular service tables and a you-are-here registration point, plus facilities such as coffee, restrooms and exits, placed on a round hall floor plan, with a small icon per service and a choice of six languages. Staff unlock an edit screen with a code to add, drag, rotate, assign and remove tables, move the registration point, add or edit services, and save the layout, and can download a QR code and a printable scan sheet. Soft natural tones in a clean Apple-like style; also known as a venue map, booth map or floor plan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -215,6 +214,11 @@ body.edit{padding-bottom:96px}.edit .tb::after,.edit .poi::after{content:"";posi
         <button class="btn" id="dlSheet">הורדת דף להדפסה</button>
       </div>
       <p class="msg" id="dlMsg"></p>
+    </div>
+    <div class="panel">
+      <h2>צפיות באתר</h2>
+      <div id="stats"><p class="note">לחצו "הצגת נתונים" כדי לראות כמה פעמים נפתחה המפה, לפי תאריך ושעה.</p></div>
+      <div class="row"><button class="btn" id="statsBtn">הצגת נתונים / רענון</button></div>
     </div>
     <div class="panel">
       <h2>החלפת קוד עריכה</h2>
@@ -475,6 +479,7 @@ function freeSpot(){const all=[...S.tables,...S.pois,S.reg];for(const [x,y] of [
 $('addT').onclick=()=>{const n=S.tables.reduce((m,t)=>Math.max(m,+t.n||0),0)+1;const p=freeSpot();const t={id:'t'+Date.now().toString(36),n,x:p[0],y:p[1],s:'',r:0};S.tables.push(t);dirty=true;renderList();openSheet(t.id)};
 $('addP').onclick=()=>{sel='__addp';drawSheet2();$('esheet').classList.remove('hide')};
 $('save2').onclick=()=>$('save').click();
+$('statsBtn').onclick=loadStats;
 
 const API='https://script.google.com/macros/s/AKfycbzCxArGdMiXDoSIyB9W5QnsdiIlFWKpSgrVx1U6pA0RE0Jj11hnzeDrE3kb4QAZyw-v/exec';
 let editCode='',pendingHash=null,pendingCode='';try{editCode=sessionStorage.getItem('fairCode')||''}catch(e){}
@@ -487,13 +492,31 @@ $('save').onclick=async()=>{
   else msg('saveMsg',res.error==='code'?'קוד העריכה כבר לא תקף. צאו והיכנסו מחדש עם הקוד העדכני.':res.error==='size'?'יותר מדי נתונים לשמירה.':'השמירה נכשלה. נסו שוב.','err')}
  catch(e){msg('saveMsg','אין חיבור לשרת השמירה. בדקו את האינטרנט ונסו שוב.','err')}
  $('save').disabled=false;$('save2').disabled=false};
+function applyState(d){if(!d||!Array.isArray(d.tables)||dirty)return false;for(const k of ['tables','services','pois','reg','url'])if(d[k]!=null)S[k]=d[k];
+ if(!Array.isArray(S.services)||!S.services.length)S.services=JSON.parse(JSON.stringify(DEF_SV));
+ setLang(lang);renderMap();if(ed()){$('url').value=S.url||'';$('regShow').checked=!!S.reg.show;fillSvcSelect();syncSel();renderSvcEd();drawQR()}return true}
 async function loadRemote(){$('mapcard').classList.add('loading');
- try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),9000);const r=await fetch(API,{signal:ctl.signal,cache:'no-store'});clearTimeout(tm);const d=await r.json();
-  if(d&&Array.isArray(d.tables)&&!dirty){for(const k of ['tables','services','pois','reg','url'])if(d[k]!=null)S[k]=d[k];
-   if(!Array.isArray(S.services)||!S.services.length)S.services=JSON.parse(JSON.stringify(DEF_SV));
-   setLang(lang);renderMap();if(ed()){$('url').value=S.url||'';$('regShow').checked=!!S.reg.show;fillSvcSelect();syncSel();renderSvcEd();drawQR()}}}
- catch(e){}
+ try{const c=JSON.parse(localStorage.getItem('fairState')||'null');if(c)applyState(c)}catch(e){}
+ const isEd=location.hash==='#edit'||!!editCode;let first='';
+ try{const td=new Date().toDateString();if(!isEd&&localStorage.getItem('fairSeen')!==td){first='&u=1';localStorage.setItem('fairSeen',td)}}catch(e){}
+ for(let a=0;a<4;a++){
+  try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),9000);
+   const r=await fetch(API+'?v=1'+(isEd?'&ed=1':'')+(a===0?first:''),{signal:ctl.signal,cache:'no-store'});clearTimeout(tm);const d=await r.json();
+   if(d&&Array.isArray(d.tables)){applyState(d);try{localStorage.setItem('fairState',JSON.stringify(d))}catch(e){}break}}
+  catch(e){}
+  await new Promise(r=>setTimeout(r,1500*(a+1)))}
  $('mapcard').classList.remove('loading')}
+async function loadStats(){const box=$('stats');box.innerHTML='<p class="note">טוען…</p>';
+ try{const res=await api({code:editCode,stats:true});if(!res.ok){box.innerHTML='<p class="msg err">לא ניתן לטעון נתונים.</p>';return}
+  const days={};let tv=0,tu=0;for(const r of res.rows){(days[r.d]=days[r.d]||{v:0,u:0,h:{}});days[r.d].v+=r.v;days[r.d].u+=r.u;days[r.d].h[r.h]=r.v;tv+=r.v;tu+=r.u}
+  const ds=Object.keys(days).sort().reverse();
+  if(!ds.length){box.innerHTML='<p class="note">עדיין אין צפיות. כניסות למסך העריכה לא נספרות.</p>';return}
+  const fmt=d=>{const [y,m,dd]=d.split('-');return dd+'.'+m+'.'+y};
+  box.innerHTML=`<div class="srow" style="grid-template-columns:repeat(3,minmax(0,1fr));text-align:center"><div><b style="font-size:24px">${tv}</b><br><span class="note">צפיות</span></div><div><b style="font-size:24px">${tu}</b><br><span class="note">מכשירים ביום</span></div><div><b style="font-size:24px">${ds.length}</b><br><span class="note">ימים</span></div></div>`+
+  ds.map(d=>{const x=days[d],hs=Object.keys(x.h).map(Number).sort((a,b)=>a-b),mx=Math.max(...hs.map(h=>x.h[h]));
+   return `<details class="srow"><summary><b>${fmt(d)}</b> · ${x.v} צפיות · ${x.u} מכשירים</summary>${hs.map(h=>`<div style="display:flex;align-items:center;gap:8px;font-size:13px;margin:3px 0"><span style="width:44px;flex:none" dir="ltr">${String(h).padStart(2,'0')}:00</span><span style="flex:1;background:var(--bg);border-radius:6px;height:14px"><span style="display:block;height:14px;border-radius:6px;background:var(--acc);width:${Math.max(4,x.h[h]/mx*100)}%"></span></span><span style="width:30px;text-align:end">${x.h[h]}</span></div>`).join('')}</details>`}).join('')+
+  `<p class="note">עודכן: ${esc(res.now)} (שעון ישראל). הנתונים אנונימיים – נספרות טעינות של מפת המבקרים בלבד.</p>`}
+ catch(e){box.innerHTML='<p class="msg err">אין חיבור לשרת. נסו שוב.</p>'}}
 
 // QR + print sheet
 function drawQR(){const cv=$('qr'),cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,600,600);
