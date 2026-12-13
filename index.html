@@ -94,7 +94,7 @@ h1{font-size:clamp(24px,5.4vw,38px);line-height:1.08;margin:4px 0 0;font-weight:
 .map{position:relative;width:100%;touch-action:pan-x pan-y;margin:0 auto}
 .map>img,.map>svg.ph{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;pointer-events:none}
 .ph .hall{fill:light-dark(#ece6db,#2a2824);stroke:light-dark(#cfc6b7,#4a463f);stroke-width:6}
-.ph .lobby{fill:light-dark(#f1ece3,#2f2c28);stroke:light-dark(#cfc6b7,#4a463f);stroke-width:6}.pass{fill:light-dark(#ece6db,#2a2824)}.lob{opacity:.7}
+.ph .lobfill{fill:light-dark(#f2ede5,#2e2b27)}.hall{stroke-linejoin:round}.lob{opacity:.7}
 .tree{fill:light-dark(#e3e8d8,#2c3328);stroke:light-dark(#b9c4a3,#4b5743);stroke-width:2}.treec{fill:light-dark(#c7d3ae,#3d4a35)}
 .sky{fill:light-dark(#f3efe8,#302d29);stroke:light-dark(#ddd5c8,#3a3732);stroke-width:2;stroke-dasharray:8 10}
 .ph .col{fill:light-dark(#fff,#3a3732);stroke:light-dark(#bdb3a3,#5a554d);stroke-width:3}
@@ -421,15 +421,13 @@ function venueSvg(){const t=L[UL()],d=t.dir;
  const cols=[];for(let k=0;k<16;k++){const a=Math.PI*2*k/16+Math.PI/16;const x=500+392*Math.sin(a),y=530-392*Math.cos(a);if(Math.abs(x-500)<120&&(y<300||y>800))continue;cols.push(`<circle class="col" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13"/>`)}
  return `<svg class="ph" viewBox="0 0 1000 1280" aria-hidden="true">
  <rect class="aud" x="250" y="14" width="500" height="92" rx="18"/><text class="lbl" x="500" y="72" direction="${d}">${esc(t.hallLbl)}</text>
- <rect class="lobby" x="170" y="1010" width="660" height="196" rx="30"/>
- <rect class="pass" x="420" y="930" width="160" height="96"/>
- <circle class="hall" cx="500" cy="530" r="430"/>
+ <path class="hall" d="M570 954.3 A430 430 0 1 0 430 954.3 L430 1010 L200 1010 Q170 1010 170 1040 L170 1176 Q170 1206 200 1206 L800 1206 Q830 1206 830 1176 L830 1040 Q830 1010 800 1010 L570 1010 Z"/>
+ <rect class="lobfill" x="173" y="1013" width="654" height="190" rx="27"/>
  <circle class="sky" cx="500" cy="530" r="250"/>
  ${ctrTrees()?'<circle class="tree" cx="500" cy="530" r="92"/><circle class="treec" cx="478" cy="512" r="30"/><circle class="treec" cx="528" cy="520" r="26"/><circle class="treec" cx="500" cy="556" r="28"/>':''}
  <text class="lbl sm" x="500" y="${ctrTrees()?650:540}" direction="${d}">${esc(ctrText(t))}</text>
  ${cols.join('')}
  <rect class="door" x="330" y="104" width="110" height="24" rx="5"/><rect class="door" x="560" y="104" width="110" height="24" rx="5"/>
- <rect class="pass" x="426" y="944" width="148" height="80"/>
  <text class="lbl sm lob" x="500" y="1192" direction="${d}">${esc(t.lobbyLbl)}</text>
  <path class="arr" d="M500 1262 L500 1214 M482 1232 L500 1214 L518 1232"/>
  <text class="lbl sm" x="${d==='rtl'?'472':'528'}" y="1250" style="text-anchor:start" direction="${d}">${esc(t.entryLbl)}</text>
