@@ -352,7 +352,7 @@ const icon=k=>svg((ICONS[k]||ICONS.star)[1]);
 const safeColor=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#9b958b';
 
 let lang='he';
-try{lang=localStorage.getItem('fairLang')||''}catch(e){}
+lang='';try{localStorage.removeItem('fairLang')}catch(e){}
 if(!L[lang]){const n=(navigator.language||'he').slice(0,2);lang=L[n]?n:'he'}
 let mode='view',zoom=1,focusSvc=null,sel=null,dirty=false,tipId=null;
 
@@ -373,7 +373,7 @@ const hashCode=c=>sha256('pt-fair:'+c.trim());
 const ed=()=>mode==='edit';
 const UL=()=>ed()?'he':lang;
 function T(k){return L[UL()][k]}
-function setLang(l){lang=l;try{localStorage.setItem('fairLang',l)}catch(e){}
+function setLang(l){lang=l;
  const html=document.documentElement;html.lang=UL();html.dir=L[UL()].dir;renderText();renderList();if(!MAP&&$('map').firstChild)renderMap();else renderPins()}
 function renderText(){
  const t=L[UL()];
@@ -521,7 +521,7 @@ function openSheet(id){sel=id;rmArm=false;renderPins();syncSel();drawSheet2();$(
  const el=$('pins').querySelector(`[data-id="${CSS.escape(id)}"]`);if(el){const r=el.getBoundingClientRect(),lim=innerHeight*0.36;if(r.top>lim||r.top<60)window.scrollBy({top:r.top-innerHeight*0.2,behavior:'smooth'})}}
 function setNum(t,n){n=Math.round(+n);if(!(n>=1&&n<=999))return;if(n===+t.n)return;const o=S.tables.find(x=>x!==t&&+x.n===n);if(o)o.n=+t.n;t.n=n;dirty=true;renderPins();renderList();drawSheet2()}
 function renumber(){const cx=500,cy=530;const W=S.tables.map(t=>{const dx=t.x*10-cx,dy=t.y*12.8-cy;return{t,r:Math.hypot(dx,dy),a:Math.atan2(dx,-dy)*180/Math.PI}});
- const thr=257;const outer=W.filter(w=>w.r>=thr).sort((p,q)=>p.a-q.a),inner=W.filter(w=>w.r<thr).sort((p,q)=>p.a-q.a);let n=1;for(const w of outer.concat(inner))w.t.n=n++;dirty=true;renderPins();renderList();if(sel)drawSheet2()}
+ const thr=257;const outer=W.filter(w=>w.r>=thr).sort((p,q)=>p.a-q.a),inner=W.filter(w=>w.r<thr).sort((p,q)=>p.a-q.a);let n=1;for(const w of outer.concat(inner))w.t.n=n++;dirty=true;renderPins();renderList();if(sel)drawSheet2();return (outer.length?'1–'+outer.length+' בטבעת החיצונית':'')+(inner.length?(outer.length?', ':'')+(outer.length+1)+'–'+(outer.length+inner.length)+' בפנימית':'')}
 function drawSheet2(){const id=sel,t=S.tables.find(v=>v.id===id),o=S.pois.find(v=>v.id===id);let h='';
  if(id==='__addp'){$('eTitle').textContent='הוספת נקודה';h=`<div class="sgrid">${Object.keys(POI).map(k=>`<button data-a="addp" data-v="${k}"><span class="ic" style="background:#7a746b;border-radius:50%">${svg(POI[k][0])}</span>${esc(POI[k][1].he)}</button>`).join('')}</div>`}
  else if(t){$('eTitle').textContent='שולחן '+t.n+(svcById(t.s)?' · '+(svcById(t.s).n.he||''):'');
@@ -545,7 +545,7 @@ $('eBody').addEventListener('change',e=>{if(e.target.dataset.a==='regshow'){S.re
 $('eClose').onclick=()=>{closeSheet();sel=null;renderPins()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('esheet').classList.contains('hide')){closeSheet();sel=null;renderPins()}});
 function freeSpot(){const all=[...S.tables,...S.pois,S.reg];for(const [x,y] of [[50,32],[42,32],[58,32],[50,24],[50,66],[40,66],[60,66],[30,50],[70,50]]){if(all.every(o=>Math.hypot(o.x-x,o.y-y)>6))return [x,y]}return [50,32]}
-$('renum').onclick=()=>{if(confirmRenum()){renumber()}};
+$('renum').onclick=()=>{const o=S.tables.length;const ok=confirm('מספור מחדש של כל '+o+' השולחנות?\n\nהמספרים יסודרו לפי המיקום: קודם הטבעת החיצונית ואז הפנימית, עם כיוון השעון מהכניסה.\nהשיבוצים נשארים צמודים לשולחנות.');if(!ok)return;const r=renumber();msg('saveMsg','המספרים עודכנו: '+r,'ok')};
 let renArm=0;function confirmRenum(){const b=$('renum');if(Date.now()-renArm<4000){b.textContent='מספור מחדש';renArm=0;return true}renArm=Date.now();b.textContent='לחצו שוב לאישור';setTimeout(()=>{if(renArm&&Date.now()-renArm>=4000){b.textContent='מספור מחדש';renArm=0}},4100);return false}
 function freeNum(){const u=new Set(S.tables.map(t=>+t.n));let n=1;while(u.has(n))n++;return n}
 $('addT').onclick=()=>{const n=freeNum();const p=freeSpot();const t={id:'t'+Date.now().toString(36),n,x:p[0],y:p[1],s:'',r:0};S.tables.push(t);dirty=true;renderList();openSheet(t.id)};
