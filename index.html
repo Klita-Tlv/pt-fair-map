@@ -593,7 +593,7 @@ $('statsFrom').value=statsFrom();
 $('statsFrom').onchange=e=>{try{localStorage.setItem('statsFrom',e.target.value)}catch(x){}drawStats()};
 $('statsAll').onclick=()=>{try{localStorage.setItem('statsFrom','')}catch(x){}$('statsFrom').value='';drawStats()};
 
-const API='https://script.google.com/macros/s/AKfycbzCxArGdMiXDoSIyB9W5QnsdiIlFWKpSgrVx1U6pA0RE0Jj11hnzeDrE3kb4QAZyw-v/exec';
+const API='https://script.google.com/macros/s/AKfycbznzlq-njKsBKTqHN_PYr3ao07dwYjflBtPqaGtE49clH_SmepdmBKqILb4FJe8F5nR/exec';
 let editCode='',pendingHash=null,pendingCode='';try{editCode=sessionStorage.getItem('fairCode')||''}catch(e){}
 async function api(body){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)});return r.json()}
 $('save').onclick=async()=>{
